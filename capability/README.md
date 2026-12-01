@@ -15,7 +15,8 @@
 ## Сквозная платформа массового выполнения — `platform/`
 
 Как Git Herder задаёт контекст, отбор, безопасность, сеть, вывод в терминал и
-журнал для **всех** массовых команд.
+журнал для **всех** массовых команд и даёт
+[готовность к ИИ-агенту](platform/agent-readiness.md).
 
 | Capability | Файл |
 | ---------- | ---- |
@@ -25,6 +26,7 @@
 | Отказоустойчивое выполнение массовых сетевых операций | [resilient-network-execution.md](platform/resilient-network-execution.md) |
 | Обратная связь в терминале | [terminal-feedback.md](platform/terminal-feedback.md) |
 | Трассировка выполнения | [operation-trace.md](platform/operation-trace.md) |
+| Готовность к ИИ-агенту | [agent-readiness.md](platform/agent-readiness.md) |
 
 ## Операции на SCM-платформе — `scm/`
 
@@ -51,8 +53,10 @@
 | Массовое выполнение локальных git-операций | proposed | [BG-6](../motivation/goals.md#bg-6), [BG-7](../motivation/goals.md#bg-7), [BG-8](../motivation/goals.md#bg-8) |
 | Двустороннее выравнивание рабочих копий | proposed | [BG-5](../motivation/goals.md#bg-5), [BG-6](../motivation/goals.md#bg-6) |
 
-См. [publish-local-working-copies-to-scm.md](local/publish-local-working-copies-to-scm.md) (первая публикация: API SCM, origin, push);
-[mass-local-git-operations.md](local/mass-local-git-operations.md) (pull, fetch, push в существующие remotes, merge, switch, remote);
+См. [publish-local-working-copies-to-scm.md](local/publish-local-working-copies-to-scm.md)
+(первая публикация: API SCM, origin, push);
+[mass-local-git-operations.md](local/mass-local-git-operations.md)
+(pull, fetch, push в существующие remotes, merge, switch, remote);
 [working-copy-exchange.md](local/working-copy-exchange.md)
 (получение и отправка в одном прогоне).
 

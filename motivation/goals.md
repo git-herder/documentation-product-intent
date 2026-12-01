@@ -33,6 +33,8 @@
 | P1+ | GitVerse | BG-1–BG-8 по мере реализации capability |
 
 Драйвер [BD-7](drivers.md#bd-7) обосновывает мультиплатформенность для OSS.
+[BG-9](#bg-9) не делится по платформам: [навык для ИИ-агента][AGENT-SKILL-TERM]
+описывает установленную поставку целиком.
 
 ## Реестр целей
 
@@ -176,6 +178,25 @@ Capability:
 
 **Драйверы:** [BD-1](drivers.md#bd-1), [BD-3](drivers.md#bd-3), [BD-7](drivers.md#bd-7).
 
+### BG-9 {#bg-9}
+
+**Приоритет:** P1.
+
+**Готовность к ИИ-агенту.** Снизить повторные объяснения продукта агенту:
+установленная поставка готовит [навык для ИИ-агента][AGENT-SKILL-TERM], и дальше
+агент применяет продукт сам. Оба горизонта входят в одну цель — этот проект и
+сам разработчик во всех его проектах. Capability:
+[готовность к ИИ-агенту][agent-readiness.md].
+
+**Как измерять:** человек один раз выбирает горизонт и получает навык от
+установленной поставки; в новом диалоге агент вызывает продукт сам; объяснение
+не повторяют в следующих диалогах; после обновления поставки то же действие
+обновляет навык, и агент говорит про установленную поставку.
+
+**Стейкхолдеры:** [ST-1](stakeholders.md#st-1), [ST-2](stakeholders.md#st-2).
+
+**Драйверы:** [BD-8](drivers.md#bd-8).
+
 ## Связь целей и драйверов
 
 ```mermaid
@@ -188,6 +209,7 @@ flowchart TB
     BD5[BD5_visibility]
     BD6[BD6_integrations_metadata]
     BD7[BD7_oss_multi_scm]
+    BD8[BD8_agent_demand]
   end
   subgraph goals [Goals]
     BG1[BG1_clone]
@@ -198,6 +220,7 @@ flowchart TB
     BG6[BG6_sync]
     BG8[BG8_switch]
     BG7[BG7_remotes]
+    BG9[BG9_agent_readiness]
   end
   BD1 --> BG1
   BD1 --> BG5
@@ -221,6 +244,7 @@ flowchart TB
   BD7 --> BG6
   BD7 --> BG7
   BD7 --> BG8
+  BD8 --> BG9
 ```
 
 <!-- LINKS -->
@@ -228,3 +252,5 @@ flowchart TB
 [BUSINESS-GOAL-TERM]: ../../../glossary/terms/business-goal.md
 [SCM-PLATFORM-TERM]: ../../../glossary/terms/scm-platform.md
 [working-copy-exchange.md]: ../capability/local/working-copy-exchange.md
+[AGENT-SKILL-TERM]: ../../../glossary/terms/agent-skill.md
+[agent-readiness.md]: ../capability/platform/agent-readiness.md
