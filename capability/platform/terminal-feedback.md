@@ -117,7 +117,7 @@ last_reviewed: 2026-11-17
 
 <!-- LINKS -->
 
-[STAKEHOLDER-TERM]: ../../../../glossary/terms/stakeholder.md
+[STAKEHOLDER-TERM]: ../../../../playbook/glossary/terms/stakeholder.md
 [goals.md]: ../../motivation/goals.md
 [profiles.md]: profiles.md
 [ST-1]: ../../motivation/stakeholders.md#st-1

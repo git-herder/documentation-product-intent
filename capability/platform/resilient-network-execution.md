@@ -141,7 +141,7 @@ last_reviewed: 2026-11-18
 
 <!-- LINKS -->
 
-[STAKEHOLDER-TERM]: ../../../../glossary/terms/stakeholder.md
+[STAKEHOLDER-TERM]: ../../../../playbook/glossary/terms/stakeholder.md
 [upward-references]: ../../../../playbook/principles/upward-references.md
 [mass-local]: ../local/mass-local-git-operations.md
 [profiles.md]: profiles.md

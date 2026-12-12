@@ -8,15 +8,16 @@
 
 Команда: `git-herder`, синонимы: `githerder`, `gherd`.
 
-Слой мотивации — [бизнес-цели](../../glossary/terms/business-goal.md), [бизнес-драйверы](../../glossary/terms/business-driver.md)
-и [стейкхолдеры](../../glossary/terms/stakeholder.md):
+Слой мотивации — [бизнес-цели](../../playbook/glossary/terms/business-goal.md),
+[бизнес-драйверы](../../playbook/glossary/terms/business-driver.md) и
+[стейкхолдеры](../../playbook/glossary/terms/stakeholder.md):
 <!-- markdownlint-disable MD060 -->
 | Раздел                                                     | Файл                                                       |
 | ---------------------------------------------------------- | ---------------------------------------------------------- |
 | Стейкхолдеры                                               | [motivation/stakeholders.md](motivation/stakeholders.md) |
 | Бизнес-драйверы                                            | [motivation/drivers.md](motivation/drivers.md)           |
 | Бизнес-цели                                                | [motivation/goals.md](motivation/goals.md)               |
-| [Capability](../../glossary/terms/capability.md) | [capability/README.md](capability/README.md) (каталог по контекстам) |
+| [Capability](../../playbook/glossary/terms/capability.md) | [capability/README.md](capability/README.md) (каталог по контекстам) |
 
 ## Вне области продукта
 

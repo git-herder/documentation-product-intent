@@ -145,7 +145,7 @@ Git Herder даёт **единый CLI** для **массового** **доб�
 <!-- LINKS -->
 
 [SCM-PLATFORM-TERM]: ../../../../glossary/terms/scm-platform.md
-[STAKEHOLDER-TERM]: ../../../../glossary/terms/stakeholder.md
+[STAKEHOLDER-TERM]: ../../../../playbook/glossary/terms/stakeholder.md
 [upward-references]: ../../../../playbook/principles/upward-references.md
 [repository-selection.md]: ../platform/repository-selection.md
 [profiles.md]: ../platform/profiles.md

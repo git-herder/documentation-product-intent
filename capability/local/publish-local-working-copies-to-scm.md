@@ -150,4 +150,4 @@ push или локальное состояние git не позволяет з
 
 - Цели: [BG-5](../../motivation/goals.md#bg-5) (primary — первая публикация).
 - Драйверы: [BD-1](../../motivation/drivers.md#bd-1), [BD-3](../../motivation/drivers.md#bd-3), [BD-7](../../motivation/drivers.md#bd-7).
-- [Стейкхолдеры](../../../../glossary/terms/stakeholder.md): [ST-1](../../motivation/stakeholders.md#st-1).
+- [Стейкхолдеры](../../../../playbook/glossary/terms/stakeholder.md): [ST-1](../../motivation/stakeholders.md#st-1).

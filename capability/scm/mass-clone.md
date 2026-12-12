@@ -153,7 +153,7 @@ Git Herder позволяет **одной командой** получить �
 <!-- LINKS -->
 
 [SCM-PLATFORM-TERM]: ../../../../glossary/terms/scm-platform.md
-[STAKEHOLDER-TERM]: ../../../../glossary/terms/stakeholder.md
+[STAKEHOLDER-TERM]: ../../../../playbook/glossary/terms/stakeholder.md
 [goals.md]: ../../motivation/goals.md
 [upward-references]: ../../../../playbook/principles/upward-references.md
 [repository-selection.md]: ../platform/repository-selection.md

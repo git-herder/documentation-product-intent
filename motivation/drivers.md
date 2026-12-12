@@ -85,5 +85,5 @@
 
 <!-- LINKS -->
 
-[BUSINESS-DRIVER-TERM]: ../../../glossary/terms/business-driver.md
+[BUSINESS-DRIVER-TERM]: ../../../playbook/glossary/terms/business-driver.md
 [SCM-PLATFORM-TERM]: ../../../glossary/terms/scm-platform.md

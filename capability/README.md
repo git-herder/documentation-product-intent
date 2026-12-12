@@ -1,11 +1,13 @@
 # Каталог capability Git Herder
 
-Документы в этом каталоге описывают [Capability](../../../glossary/terms/capability.md)
+Документы в этом каталоге описывают [Capability](../../../playbook/glossary/terms/capability.md)
 продукта — устойчивые способности CLI, а не отдельные команды или user stories.
 Трассировка к [бизнес-целям](../motivation/goals.md) — в каждом файле и в реестре
 целей.
 
-Файлы разложены по **ограниченным контекстам** (подкаталоги). Сквозные capability
+Файлы разложены по [ограниченным
+контекстам](../../../playbook/glossary/terms/bounded-context.md) (подкаталоги).
+Сквозные capability
 в [`platform/`](platform/) обслуживают любую массовую операцию; прикладные — в
 [`scm/`](scm/) (операции на [SCM-платформе](../../../glossary/terms/scm-platform.md))
 и [`local/`](local/) (операции над локальными рабочими копиями на диске). Две

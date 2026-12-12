@@ -138,7 +138,7 @@ Git Herder даёт **общую модель отбора** для любой �
 <!-- LINKS -->
 
 [SCM-PLATFORM-TERM]: ../../../../glossary/terms/scm-platform.md
-[STAKEHOLDER-TERM]: ../../../../glossary/terms/stakeholder.md
+[STAKEHOLDER-TERM]: ../../../../playbook/glossary/terms/stakeholder.md
 [upward-references]: ../../../../playbook/principles/upward-references.md
 [profiles.md]: profiles.md
 [ST-1]: ../../motivation/stakeholders.md#st-1

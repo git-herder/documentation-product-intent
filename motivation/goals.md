@@ -249,7 +249,7 @@ flowchart TB
 
 <!-- LINKS -->
 
-[BUSINESS-GOAL-TERM]: ../../../glossary/terms/business-goal.md
+[BUSINESS-GOAL-TERM]: ../../../playbook/glossary/terms/business-goal.md
 [SCM-PLATFORM-TERM]: ../../../glossary/terms/scm-platform.md
 [working-copy-exchange.md]: ../capability/local/working-copy-exchange.md
 [AGENT-SKILL-TERM]: ../../../glossary/terms/agent-skill.md

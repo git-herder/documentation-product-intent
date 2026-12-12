@@ -188,7 +188,7 @@ Git Herder позволяет запустить поддерживаемую м
 
 <!-- LINKS -->
 
-[STAKEHOLDER-TERM]: ../../../../glossary/terms/stakeholder.md
+[STAKEHOLDER-TERM]: ../../../../playbook/glossary/terms/stakeholder.md
 [goals.md]: ../../motivation/goals.md
 [repository-selection.md]: repository-selection.md
 [profiles.md]: profiles.md

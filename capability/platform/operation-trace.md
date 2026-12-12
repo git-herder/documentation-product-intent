@@ -96,7 +96,7 @@ last_reviewed: 2026-10-16
 
 <!-- LINKS -->
 
-[STAKEHOLDER-TERM]: ../../../../glossary/terms/stakeholder.md
+[STAKEHOLDER-TERM]: ../../../../playbook/glossary/terms/stakeholder.md
 [upward-references]: ../../../../playbook/principles/upward-references.md
 [profiles.md]: profiles.md
 [ST-1]: ../../motivation/stakeholders.md#st-1

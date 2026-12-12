@@ -176,7 +176,7 @@ Git Herder за один массовый прогон выравнивает т
 
 [REMOTE-TERM]: ../../../../glossary/terms/remote.md
 [SCM-PLATFORM-TERM]: ../../../../glossary/terms/scm-platform.md
-[STAKEHOLDER-TERM]: ../../../../glossary/terms/stakeholder.md
+[STAKEHOLDER-TERM]: ../../../../playbook/glossary/terms/stakeholder.md
 [upward-references]: ../../../../playbook/principles/upward-references.md
 [repository-selection.md]: ../platform/repository-selection.md
 [profiles.md]: ../platform/profiles.md

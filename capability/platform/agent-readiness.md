@@ -97,9 +97,9 @@ last_reviewed: 2026-12-01
 
 <!-- LINKS -->
 
-[CAPABILITY-TERM]: ../../../../glossary/terms/capability.md
+[CAPABILITY-TERM]: ../../../../playbook/glossary/terms/capability.md
 [AGENT-SKILL-TERM]: ../../../../glossary/terms/agent-skill.md
-[STAKEHOLDER-TERM]: ../../../../glossary/terms/stakeholder.md
+[STAKEHOLDER-TERM]: ../../../../playbook/glossary/terms/stakeholder.md
 [upward-references]: ../../../../playbook/principles/upward-references.md
 [ST-1]: ../../motivation/stakeholders.md#st-1
 [ST-2]: ../../motivation/stakeholders.md#st-2

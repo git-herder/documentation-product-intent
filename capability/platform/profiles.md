@@ -134,7 +134,7 @@ last_reviewed: 2026-10-16
 <!-- LINKS -->
 
 [SCM-PLATFORM-TERM]: ../../../../glossary/terms/scm-platform.md
-[STAKEHOLDER-TERM]: ../../../../glossary/terms/stakeholder.md
+[STAKEHOLDER-TERM]: ../../../../playbook/glossary/terms/stakeholder.md
 [goals.md]: ../../motivation/goals.md
 [ST-1]: ../../motivation/stakeholders.md#st-1
 [ST-3]: ../../motivation/stakeholders.md#st-3

@@ -137,7 +137,7 @@ Git Herder позволяет по [SCM-отбору][repository-selection.md] �
 <!-- LINKS -->
 
 [SCM-PLATFORM-TERM]: ../../../../glossary/terms/scm-platform.md
-[STAKEHOLDER-TERM]: ../../../../glossary/terms/stakeholder.md
+[STAKEHOLDER-TERM]: ../../../../playbook/glossary/terms/stakeholder.md
 [goals.md]: ../../motivation/goals.md#допущения-продукта-границы-для-измерения
 [repository-selection.md]: ../platform/repository-selection.md
 [profiles.md]: ../platform/profiles.md
