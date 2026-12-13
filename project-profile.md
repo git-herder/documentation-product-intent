@@ -1,8 +1,9 @@
 # Профиль проекта
 
-[Профиль проекта][PROJECT-PROFILE-TERM] Git Herder: имена, которыми этот проект
-связал метод. Правило — [принцип][PROJECT-PROFILE-PRINCIPLE]. Каркас файла —
-[шаблон][PROJECT-PROFILE-TEMPLATE].
+[Профиль проекта][PROJECT-PROFILE-TERM] Git Herder. Здесь записаны трекер,
+нотация, карта репозиториев, роли, ветка и пороги этого проекта. Как заполнять
+— в [принципе][PROJECT-PROFILE-PRINCIPLE]. Файл собран из
+[шаблона][PROJECT-PROFILE-TEMPLATE].
 
 ## Слоты
 
