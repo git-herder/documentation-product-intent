@@ -19,8 +19,8 @@
 | Бизнес-цели                                                | [motivation/goals.md](motivation/goals.md)               |
 | [Capability](../../playbook/glossary/terms/capability.md) | [capability/README.md](capability/README.md) (каталог по контекстам) |
 
-[Профиль проекта](../../playbook/glossary/terms/project-profile.md) этого
-репозитория — [project-profile.md](project-profile.md).
+[Профиль продукта](../../playbook/glossary/terms/product-profile.md) этого
+репозитория — [product-profile.md](product-profile.md).
 
 ## Вне области продукта
 

@@ -1,9 +1,9 @@
-# Профиль проекта
+# Профиль продукта
 
-[Профиль проекта][PROJECT-PROFILE-TERM] Git Herder. Здесь записаны трекер,
-нотация, карта репозиториев, роли, ветка и пороги этого проекта. Как заполнять
-— в [принципе][PROJECT-PROFILE-PRINCIPLE]. Файл собран из
-[шаблона][PROJECT-PROFILE-TEMPLATE].
+[Профиль продукта][PRODUCT-PROFILE-TERM] Git Herder. Здесь записаны трекер,
+нотация, карта репозиториев, роли, ветка и пороги этого продукта. Как заполнять
+— в [принципе][PRODUCT-PROFILE-PRINCIPLE]. Файл собран из
+[шаблона][PRODUCT-PROFILE-TEMPLATE].
 
 ## Слоты
 
@@ -36,9 +36,9 @@
 
 <!-- LINKS -->
 
-[PROJECT-PROFILE-TERM]: ../../playbook/glossary/terms/project-profile.md
-[PROJECT-PROFILE-PRINCIPLE]: ../../playbook/principles/project-profile.md
-[PROJECT-PROFILE-TEMPLATE]: ../../playbook/templates/project-profile.md
+[PRODUCT-PROFILE-TERM]: ../../playbook/glossary/terms/product-profile.md
+[PRODUCT-PROFILE-PRINCIPLE]: ../../playbook/principles/product-profile.md
+[PRODUCT-PROFILE-TEMPLATE]: ../../playbook/templates/product-profile.md
 [ARCHIMATE-MODEL-TERM]: ../../playbook/glossary/terms/archimate-model.md
 [PRODUCT-INTENT-TERM]: ../../playbook/glossary/terms/product-intent.md
 [ARCHITECTURE-DECISION-TERM]: ../../playbook/glossary/terms/architecture-decision.md
