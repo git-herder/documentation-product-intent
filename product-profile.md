@@ -10,7 +10,7 @@
 | ------------------- | ------------------------------------------------------------------------------------------------------------- |
 | Трекер              | GitHub Projects организации `git-herder`, доска <https://github.com/orgs/git-herder/projects/1>             |
 | Единица учёта       | issue с типом `feature`                                                                                       |
-| Нотация архитектуры | [ArchiMate][ARCHIMATE-MODEL-TERM]                                                                             |
+| Нотация архитектуры | ArchiMate                                                                                                     |
 | Основная ветка      | `master`                                                                                                      |
 
 ## Карта репозиториев
@@ -71,6 +71,5 @@
 [PRODUCT-PROFILE-TERM]: ../../playbook/glossary/terms/product-profile.md
 [PRODUCT-PROFILE-PRINCIPLE]: ../../playbook/principles/product-profile.md
 [PRODUCT-PROFILE-TEMPLATE]: ../../playbook/templates/product-profile.md
-[ARCHIMATE-MODEL-TERM]: ../../playbook/glossary/terms/archimate-model.md
 [PRODUCT-INTENT-TERM]: ../../playbook/glossary/terms/product-intent.md
 [ARCHITECTURE-DECISION-TERM]: ../../playbook/glossary/terms/architecture-decision.md
