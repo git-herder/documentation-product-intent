@@ -19,6 +19,9 @@
 | Бизнес-цели                                                | [motivation/goals.md](motivation/goals.md)               |
 | [Capability](../../playbook/glossary/terms/capability.md) | [capability/README.md](capability/README.md) (каталог по контекстам) |
 
+[Профиль проекта](../../playbook/glossary/terms/project-profile.md) этого
+репозитория — [project-profile.md](project-profile.md).
+
 ## Вне области продукта
 
 - рефакторинг кода и управление зависимостями между репозиториями (кроме операций
