@@ -77,6 +77,6 @@
 
 [PRODUCT-PROFILE-TERM]: ../../playbook/glossary/terms/product-profile.md
 [PRODUCT-PROFILE-PRINCIPLE]: ../../playbook/principles/product-profile.md
-[PRODUCT-PROFILE-TEMPLATE]: ../../playbook/templates/product-profile.md
+[PRODUCT-PROFILE-TEMPLATE]: ../../playbook/templates/product-profile/index.md
 [PRODUCT-INTENT-TERM]: ../../playbook/glossary/terms/product-intent.md
 [ARCHITECTURE-DECISION-TERM]: ../../playbook/glossary/terms/architecture-decision.md
