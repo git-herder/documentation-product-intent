@@ -20,7 +20,7 @@
 | [Capability](../../playbook/glossary/terms/capability.md) | [capability/README.md](capability/README.md) (каталог по контекстам) |
 
 [Профиль продукта](../../playbook/glossary/terms/product-profile.md) этого
-репозитория — [product-profile.md](product-profile.md).
+репозитория — [product-profile/index.md](product-profile/index.md).
 
 ## Вне области продукта
 
